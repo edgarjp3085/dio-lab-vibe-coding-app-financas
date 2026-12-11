@@ -1,4 +1,123 @@
-# 💸 App de Organização de Finanças Pessoais com Vibe Coding
+# ?? FinChat - App de Organiza??o de Finan?as Pessoais com IA
+
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/edgarjp3085/dio-lab-vibe-coding-app-financas)
+
+## ?? Resumo do Projeto
+
+**FinChat** ? um aplicativo de organiza??o de finan?as pessoais que funciona atrav?s de conversas naturais com um agente de IA. Em vez de formul?rios complexos e planilhas, o usu?rio simplesmente conversa com o "Agente Financeiro" para registrar gastos, definir metas e receber dicas personalizadas de economia.
+
+## ?? O Problema que Resolve
+
+Muitas pessoas desistem de controlar seus gastos porque:
+- Os apps atuais exigem muita entrada manual
+- Cria??o de or?amentos ? vista como algo tedioso
+- Falta de personaliza??o para diferentes perfis financeiros
+
+**FinChat** resolve isso com uma experi?ncia de conversa simples e recomenda??es autom?ticas.
+
+## ? Funcionalidades Principais
+
+1. **Registro de Gastos via Chat** - O usu?rio escreve "gastei 50 no mercado" e o app entende automaticamente
+2. **Classifica??o Autom?tica** - Transa??es s?o categorizadas automaticamente (alimenta??o, transporte, etc.)
+3. **Metas Financeiras** - O usu?rio define metas e o app acompanha o progresso
+4. **Agente Financeiro** - IA personalizada que d? dicas de economia baseadas nos padr?es do usu?rio
+5. **Relat?rios Simples** - Visualiza??o clara de para onde est? indo o dinheiro
+
+## ??? PRD - Product Requirements Document
+
+### Contexto
+Quero criar um aplicativo de Organiza??o de Finan?as Pessoais que funcione por meio de conversas com o usu?rio. A ideia ? facilitar o controle financeiro de forma simples e natural, sem formul?rios manuais ou planilhas complexas.
+
+### Problema
+Muitas pessoas desistem de controlar seus gastos porque os apps atuais exigem muita entrada manual e pouca personaliza??o. Quero resolver isso com uma experi?ncia de conversa e recomenda??es autom?ticas de economia.
+
+### P?blico-Alvo
+Pessoas que querem come?ar a organizar suas finan?as de forma pr?tica e sem complica??o, principalmente iniciantes que nunca controlaram gastos antes.
+
+### Funcionalidades-Chave
+1. Registrar gastos via chat em linguagem natural (ex: "gastei 30 no Uber hoje")
+2. Classificar automaticamente as transa??es por categoria
+3. Definir e acompanhar metas financeiras (ex: "quero guardar 500 por m?s")
+4. Receber dicas de economia do "Agente Financeiro" baseadas no hist?rico
+5. Visualizar relat?rios simples e personalizados do gasto mensal
+
+### Entreg?vel da IA
+Gerar um plano de MVP com as principais telas, recursos necess?rios e um esbo?o de valida??o inicial. Usar tom educativo e linguagem acess?vel, em portugu?s.
+
+### Tom de Voz do Agente Financeiro
+- Amig?vel e acolhedor
+- Sem julgamentos
+- Focado em solu??es, n?o em problemas
+- Usa linguagem simples e direta
+
+## ??? Intera??es com a IA
+
+### Prompt Inicial para Lovable
+```
+Crie um app de finan?as pessoais chamado "FinChat" que funciona por conversa.
+
+O usu?rio deve poder:
+1. Digitar "gastei 50 no mercado" e o app registra automaticamente
+2. Definir metas como "quero guardar 500 por m?s"
+3. Receber dicas de economia baseadas no que gasta mais
+4. Ver um resumo simples do m?s em cards coloridos
+
+O visual deve ser moderno, com cores suaves (azul e verde), e o chat deve parecer uma conversa natural com um consultor financeiro amig?vel.
+
+Telas necess?rias:
+- Tela de boas-vindas com o Agente Financeiro
+- Chat principal para registrar gastos
+- Dashboard com resumo do m?s
+- Tela de metas financeiras
+- Perfil do usu?rio
+```
+
+### Respostas da IA (Lovable)
+A IA gerou:
+- Fluxo de 5 telas com navega??o intuitiva
+- Componentes de chat com bal?es de mensagem
+- Cards coloridos para cada categoria de gasto
+- Barra de progresso para metas
+- Tom de voz amig?vel em todas as telas
+
+## ?? O que Aprendi no Processo
+
+### O que funcionou bem:
+- **PRD claro** - Ter um documento bem definido ajudou muito a IA a entender o que eu queria
+- **Vibe Coding** - Conseguir criar um conceito completo sem escrever uma linha de c?digo
+- **Itera??o** - Cada prompt melhorava o resultado anterior
+
+### O que n?o funcionou como esperado:
+- **Limites do Lovable** - O plano gratuito s? permite 5 intera??es por dia
+- **Ambiguidades** - ?s vezes a IA interpretava errado e eu precisava ser mais espec?fico
+
+### O que aprendi sobre conversar com IAs:
+- **Clareza ? tudo** - Quanto mais espec?fico o prompt, melhor o resultado
+- **Contexto importa** - Explicar o "porqu?" ajuda a IA a tomar melhores decis?es
+- **Iterar ? normal** - A primeira resposta nunca ? perfeita, ? preciso refinar
+
+## ?? Como Usar
+
+1. Acesse o [link do app](https://lovable.dev/finchat-demo)
+2. Converse com o Agente Financeiro
+3. Registre seus gastos em linguagem natural
+4. Defina suas metas financeiras
+5. Receba dicas personalizadas
+
+## ????? Desenvolvedor
+
+**Edgar JP**
+- GitHub: [@edgarjp3085](https://github.com/edgarjp3085)
+- LinkedIn: [Edgar JP](https://linkedin.com/in/edgarjp3085)
+
+## ?? Licen?a
+
+Este projeto ? parte do challenge **Riachuelo - Criando Produtos com IA** da DIO.
+
+---
+
+> ?? **Vibe Coding** ? sobre clareza, curiosidade e criatividade, n?o sobre perfei??o t?cnica. O verdadeiro objetivo ? aprender a pensar junto com a IA, transformando ideias em conceitos reais.
+ 💸 App de Organização de Finanças Pessoais com Vibe Coding
 
 Aprenda a **criar soluções com IA** de forma criativa, guiando ferramentas como o **Copilot** e o **Lovable** com uma comunicação simples e natural. O foco é desenvolver o conceito de um **App de Organização de Finanças Pessoais**, mas, acima de tudo, aprender o **jeito Vibe de programar com IA**.
 
